@@ -87,41 +87,40 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-420%20hrs%2043%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-29.84%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-30.07%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    5 hrs 51 mins       ██████████████████████░░░   86.03 % 
-Markdown                 56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+Other                    3 hrs 57 mins       ████████████████████░░░░░   80.64 % 
+Markdown                 56 mins             █████░░░░░░░░░░░░░░░░░░░░   19.30 % 
+HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 38 mins (97.4%)
+⏱ AI Coding Time: 4 hrs 44 mins (96.39%)
 
 ✍️ 0 lines written by AI, 9 lines written by hand (0.0% AI-written)
 
-🔤 1,396,389,252 Input Tokens, 3,119,047 Output Tokens
+🔤 882,733,605 Input Tokens, 2,025,464 Output Tokens
 
-💵 $4235.95 Estimated AI Cost This Week
+💵 $2678.58 Estimated AI Cost This Week
 
-🧠 34 AI Sessions, 172 AI Prompts
+🧠 30 AI Sessions, 118 AI Prompts
 
 Grok-Build               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 K                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📚 Verbose Prompter — average 2,012 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📚 Verbose Prompter — average 2,919 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
